@@ -841,7 +841,7 @@
     "equal": false
    },
    {
-    "name": "Otto R. Maarsingh",
+    "name": "Otto R Maarsingh",
     "self": false,
     "equal": false
    },
@@ -3378,11 +3378,11 @@
   "year": 2017,
   "venue_short": "",
   "venue": "PhD thesis, Institute for Logic, Language and Computation, University of Amsterdam",
-  "venue_key": "Data Archiving and Networked Services (DANS)",
+  "venue_key": "UvA-DARE (University of Amsterdam)",
   "status": "published",
   "doi": null,
   "arxiv": null,
-  "url": "https://dare.uva.nl/personal/pure/en/publications/categories-for-the-working-modal-logician(4331b708-f95f-4929-b4dd-6d6707162bfb).html",
+  "url": "https://handle.uba.uva.nl/personal/pure/en/publications/categories-for-the-working-modal-logician(4331b708-f95f-4929-b4dd-6d6707162bfb).html",
   "openalex": "W2626985052",
   "selected": false,
   "id": "W2626985052"
