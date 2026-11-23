@@ -113,11 +113,11 @@
   "year": 2026,
   "venue_short": "UAI",
   "venue": "Conference on Uncertainty in Artificial Intelligence",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "Uncertainty in Artificial Intelligence",
   "status": "accepted",
   "doi": null,
   "arxiv": "2603.10254",
-  "url": "https://arxiv.org/abs/2603.10254",
+  "url": "https://proceedings.mlr.press/v337/tugnoli26a.html",
   "openalex": "W7135041736",
   "selected": false,
   "id": "2603.10254"
@@ -866,7 +866,7 @@
     "equal": false
    },
    {
-    "name": "Ronald Cornet A",
+    "name": "Ronald Cornet",
     "self": false,
     "equal": false
    },
@@ -1057,11 +1057,11 @@
   "year": 2024,
   "venue_short": "UAI",
   "venue": "Conference on Uncertainty in Artificial Intelligence",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "Uncertainty in Artificial Intelligence",
   "status": "published",
   "doi": "10.48550/arxiv.2405.12658",
   "arxiv": "2405.12658",
-  "url": "http://arxiv.org/abs/2405.12658",
+  "url": "https://proceedings.mlr.press/v244/azizmalayeri24a.html",
   "openalex": "W4398230225",
   "selected": false,
   "id": "10.48550/arxiv.2405.12658"
@@ -1311,6 +1311,57 @@
   "id": "10.48550/arxiv.2307.00897"
  },
  {
+  "title": "Intensive Care Unit Physicians’ Perspectives on Artificial Intelligence–Based Clinical Decision Support Tools: Preimplementation Survey Study",
+  "authors": [
+   {
+    "name": "Siri Lise van der Meijden",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Anne de Hond",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Patrick Thoral",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Ewout Willem Steyerberg",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Ilse  M.J. Kant",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Giovanni Cinà",
+    "self": true,
+    "equal": false
+   },
+   {
+    "name": "M. Sesmu Arbous",
+    "self": false,
+    "equal": false
+   }
+  ],
+  "year": 2023,
+  "venue_short": "",
+  "venue": "JMIR Human Factors",
+  "venue_key": "JMIR Human Factors",
+  "status": "published",
+  "doi": "10.2196/39114",
+  "arxiv": null,
+  "url": "https://doi.org/10.2196/39114",
+  "openalex": "W4312629627",
+  "selected": false,
+  "id": "10.2196/39114"
+ },
+ {
   "title": "Semantic match: Debugging feature attribution methods in XAI for healthcare",
   "authors": [
    {
@@ -1337,11 +1388,11 @@
   "year": 2023,
   "venue_short": "CHIL",
   "venue": "Conference on Health, Inference, and Learning",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "Proceedings of Machine Learning Research",
   "status": "published",
   "doi": "10.48550/arxiv.2301.02080",
   "arxiv": "2301.02080",
-  "url": "http://arxiv.org/abs/2301.02080",
+  "url": "https://proceedings.mlr.press/v209/cina23a.html",
   "openalex": "W4313679563",
   "selected": false,
   "id": "10.48550/arxiv.2301.02080"
@@ -1416,57 +1467,6 @@
   "openalex": "W4213306591",
   "selected": false,
   "id": "10.2196/27795"
- },
- {
-  "title": "Intensive Care Unit Physicians’ Perspectives on Artificial Intelligence–Based Clinical Decision Support Tools: Preimplementation Survey Study",
-  "authors": [
-   {
-    "name": "Siri Lise van der Meijden",
-    "self": false,
-    "equal": false
-   },
-   {
-    "name": "Anne de Hond",
-    "self": false,
-    "equal": false
-   },
-   {
-    "name": "Patrick Thoral",
-    "self": false,
-    "equal": false
-   },
-   {
-    "name": "Ewout Willem Steyerberg",
-    "self": false,
-    "equal": false
-   },
-   {
-    "name": "Ilse  M.J. Kant",
-    "self": false,
-    "equal": false
-   },
-   {
-    "name": "Giovanni Cinà",
-    "self": true,
-    "equal": false
-   },
-   {
-    "name": "M. Sesmu Arbous",
-    "self": false,
-    "equal": false
-   }
-  ],
-  "year": 2022,
-  "venue_short": "",
-  "venue": "JMIR Human Factors",
-  "venue_key": "JMIR Human Factors",
-  "status": "published",
-  "doi": "10.2196/39114",
-  "arxiv": null,
-  "url": "https://doi.org/10.2196/39114",
-  "openalex": "W4312629627",
-  "selected": false,
-  "id": "10.2196/39114"
  },
  {
   "title": "Out-of-Distribution Detection for Medical Applications: Guidelines for Practical Evaluation",
@@ -1823,11 +1823,11 @@
   "year": 2021,
   "venue_short": "UAI",
   "venue": "Conference on Uncertainty in Artificial Intelligence",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "IT University Of Copenhagen (IT University of Copenhagen)",
   "status": "published",
   "doi": "10.48550/arxiv.2012.05329",
   "arxiv": "2012.05329",
-  "url": "http://arxiv.org/abs/2012.05329",
+  "url": "https://pure.itu.dk/portal/da/publications/b80af5a9-b1ae-45c4-b002-93bdd1b99f5b",
   "openalex": "W3134514250",
   "selected": false,
   "id": "10.48550/arxiv.2012.05329"
@@ -3497,8 +3497,8 @@
   ],
   "year": 2014,
   "venue_short": "",
-  "venue": "UvA-DARE (University of Amsterdam)",
-  "venue_key": "UvA-DARE (University of Amsterdam)",
+  "venue": "Riviste UNIMI (Università degli studi di Milano)",
+  "venue_key": "Riviste UNIMI (Università degli studi di Milano)",
   "status": "published",
   "doi": "10.13130/2037-4445/11082",
   "arxiv": null,
