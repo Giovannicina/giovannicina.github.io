@@ -26,7 +26,7 @@
   "year": 2026,
   "venue_short": "",
   "venue": "",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "arXiv",
   "status": "preprint",
   "doi": null,
   "arxiv": "2602.21889",
@@ -77,7 +77,7 @@
   "year": 2026,
   "venue_short": "",
   "venue": "",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "arXiv",
   "status": "preprint",
   "doi": null,
   "arxiv": "2603.25397",
@@ -236,7 +236,7 @@
   "year": 2026,
   "venue_short": "",
   "venue": "",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "arXiv",
   "status": "preprint",
   "doi": null,
   "arxiv": "2605.11284",
@@ -244,6 +244,37 @@
   "openalex": "W7161047658",
   "selected": false,
   "id": "2605.11284"
+ },
+ {
+  "title": "Where Animacy Lives in Large Language Models: Tracing the Circuits of the Animacy Concept",
+  "authors": [
+   {
+    "name": "Samuele Punzo",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Giovanni Cinà",
+    "self": true,
+    "equal": false
+   },
+   {
+    "name": "Sandro Pezzelle",
+    "self": false,
+    "equal": false
+   }
+  ],
+  "year": 2026,
+  "venue_short": "",
+  "venue": "BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP)",
+  "venue_key": "BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP)",
+  "status": "published",
+  "doi": "10.18653/2026.blackboxnlp-1.20",
+  "arxiv": "2607.20995",
+  "url": "https://doi.org/10.18653/2026.blackboxnlp-1.20",
+  "openalex": "W7170864153",
+  "selected": false,
+  "id": "10.18653/2026.blackboxnlp-1.20"
  },
  {
   "title": "Enhancing Quality of Care Assessments: Managing Atypical Patients in ICU Benchmarking in The Netherlands",
@@ -681,7 +712,7 @@
     "equal": false
    },
    {
-    "name": "R VOS",
+    "name": "R Vos",
     "self": false,
     "equal": false
    },
@@ -1240,7 +1271,7 @@
   "year": 2023,
   "venue_short": "",
   "venue": "",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "arXiv",
   "status": "preprint",
   "doi": "10.48550/arxiv.2311.09137",
   "arxiv": "2311.09137",
@@ -1301,7 +1332,7 @@
   "year": 2023,
   "venue_short": "",
   "venue": "",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "arXiv",
   "status": "preprint",
   "doi": "10.48550/arxiv.2307.00897",
   "arxiv": "2307.00897",
@@ -1334,7 +1365,7 @@
     "equal": false
    },
    {
-    "name": "Ilse  M.J. Kant",
+    "name": "Ilse Kant",
     "self": false,
     "equal": false
    },
@@ -1513,7 +1544,7 @@
     "equal": false
    },
    {
-    "name": "Ilse  M.J. Kant",
+    "name": "Ilse Kant",
     "self": false,
     "equal": false
    },
@@ -1797,7 +1828,7 @@
   "year": 2021,
   "venue_short": "",
   "venue": "",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "arXiv",
   "status": "preprint",
   "doi": "10.48550/arxiv.2109.06707",
   "arxiv": "2109.06707",
@@ -2131,11 +2162,6 @@
     "equal": false
    },
    {
-    "name": "the Dutch ICU Data Sharing Against Covid-19 Collaborators",
-    "self": false,
-    "equal": false
-   },
-   {
     "name": "Julia Koeter",
     "self": false,
     "equal": false
@@ -2326,12 +2352,17 @@
     "equal": false
    },
    {
-    "name": "Niels C. Gritters van den Oever",
+    "name": "Marcel Ariës",
     "self": false,
     "equal": false
    },
    {
     "name": "Martijn van Tellingen",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Annemieke Dijkstra",
     "self": false,
     "equal": false
    }
@@ -2642,11 +2673,6 @@
     "equal": false
    },
    {
-    "name": "Dutch ICU Data Sharing Against COVID-19 Collaborators",
-    "self": false,
-    "equal": false
-   },
-   {
     "name": "Thijs C. D. Rettig",
     "self": false,
     "equal": false
@@ -2822,7 +2848,7 @@
     "equal": false
    },
    {
-    "name": "Niels C. Gritters van den Oever",
+    "name": "Marcel Ariës",
     "self": false,
     "equal": false
    },
@@ -2848,6 +2874,11 @@
    },
    {
     "name": "Fuda van Diggelen",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Ali el Hassouni",
     "self": false,
     "equal": false
    }
@@ -3169,7 +3200,7 @@
   "title": "The Potential Cost-Effectiveness of a Machine Learning Tool That Can Prevent Untimely Intensive Care Unit Discharge",
   "authors": [
    {
-    "name": "Juliette de Vos",
+    "name": "Vos J",
     "self": false,
     "equal": false
    },
@@ -3238,7 +3269,7 @@
   "year": 2020,
   "venue_short": "ML4H",
   "venue": "Machine Learning for Health (ML4H) at NeurIPS",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "arXiv",
   "status": "published",
   "doi": "10.48550/arxiv.2011.03274",
   "arxiv": "2011.03274",
@@ -3269,7 +3300,7 @@
   "year": 2020,
   "venue_short": "",
   "venue": "",
-  "venue_key": "arXiv (Cornell University)",
+  "venue_key": "arXiv",
   "status": "preprint",
   "doi": "10.48550/arxiv.2004.05824",
   "arxiv": "2004.05824",
