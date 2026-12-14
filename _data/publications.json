@@ -205,6 +205,67 @@
   "id": "10.2139/ssrn.6350818"
  },
  {
+  "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
+  "authors": [
+   {
+    "name": "Mohammad Azizmalayeri",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Bob P. A. van de Loo",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Dietrich Rothenbacher",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Dhayana Dallmeier",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Mariëlle H. Emmelot‐Vonk",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Natasja M. van Schoor",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Nathalie van der Velde",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Ameen Abu–Hanna",
+    "self": false,
+    "equal": false
+   },
+   {
+    "name": "Giovanni Cinà",
+    "self": true,
+    "equal": false
+   }
+  ],
+  "year": 2026,
+  "venue_short": "",
+  "venue": "",
+  "venue_key": "arXiv",
+  "status": "preprint",
+  "doi": null,
+  "arxiv": "2612.17669",
+  "url": "https://arxiv.org/abs/2612.17669",
+  "openalex": "W7251523463",
+  "selected": false,
+  "id": "2612.17669"
+ },
+ {
   "title": "Rethinking external validation for the target population: Capturing patient-level similarity with a generative model",
   "authors": [
    {
@@ -2352,7 +2413,7 @@
     "equal": false
    },
    {
-    "name": "Marcel Ariës",
+    "name": "Niels C. Gritters van den Oever",
     "self": false,
     "equal": false
    },
@@ -2848,7 +2909,7 @@
     "equal": false
    },
    {
-    "name": "Marcel Ariës",
+    "name": "Niels C. Gritters van den Oever",
     "self": false,
     "equal": false
    },
